@@ -8,7 +8,7 @@
 ## 👤 Author Information
 - **Name:** Priyanshu
 - **Student Email:** `24f2008980@ds.study.iitm.ac.in`
-- **Repository URL:** [https://github.com/priyanshuanubis/sLightweight Multi-Modal Driver Distraction Detection System](https://github.com/priyanshuanubis/Lightweight Multi-Modal Driver Distraction Detection System)
+- **Repository URL:** [https://github.com/priyanshuanubis/sLightweight Multi-Modal Driver Distraction Detection System]([https://github.com/priyanshuanubis/Lightweight Multi-Modal Driver Distraction Detection System](https://github.com/priyanshuanubis/Lightweight-Multi-Modal-Driver-Distraction-Detection-System))
 - **Suggested Repository Name:** `multimodal-driver-distraction-detection`
 
 ---
